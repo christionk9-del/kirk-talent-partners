@@ -139,6 +139,25 @@ button[type="submit"] {
 }
 .prose { max-width: 42rem; }
 .prose h2 { font-size: 1.25rem; margin-top: 2rem; }
+.hero.jobs-hero h1 { max-width: 18ch; }
+.job-list { display: grid; gap: 1.1rem; }
+.job-card h3 { margin-bottom: 0.55rem; }
+.job-card h4 {
+  margin: 1rem 0 0.35rem;
+  font-size: 0.95rem;
+  color: var(--navy);
+}
+.job-card ul { margin: 0 0 0.8rem; padding-left: 1.2rem; }
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.job-pay { font-weight: 650; color: var(--navy); }
+.nav-links a[aria-current="page"] { color: var(--white); font-weight: 650; }
 footer {
   background: var(--navy);
   color: #c9d3de;
