@@ -63,12 +63,52 @@ header {
   color: var(--white);
   padding: 3.2rem 0 3.6rem;
 }
+.hero-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem 1.5rem;
+  margin: 0 0 1rem;
+}
+.hero-logo {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.18rem;
+  min-width: 10.25rem;
+  padding: 1rem 1.15rem 1.05rem 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-left: 3px solid #e8b296;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+}
+.hero-logo-line {
+  display: block;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-size: 1.28rem;
+  line-height: 1.15;
+  color: var(--white);
+  white-space: nowrap;
+}
+.hero-logo-accent { color: #e8b296; }
 .hero h1 {
   font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-size: clamp(1.8rem, 4vw, 2.6rem);
   line-height: 1.2;
-  margin: 0 0 1rem;
+  margin: 0;
   max-width: 18ch;
+  min-width: 0;
+}
+@media (max-width: 720px) {
+  .hero-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .hero-logo {
+    min-width: 0;
+  }
 }
 .hero p { max-width: 40rem; font-size: 1.08rem; color: #dbe3ec; }
 .actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.6rem; }
